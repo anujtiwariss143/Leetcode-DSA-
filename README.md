@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/0078-subsets) |
 | [0342-power-of-four](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/0342-power-of-four) |
+| [0693-binary-number-with-alternating-bits](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/0693-binary-number-with-alternating-bits) |
 | [1486-xor-operation-in-an-array](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/1486-xor-operation-in-an-array) |
 ## Recursion
 |  |
