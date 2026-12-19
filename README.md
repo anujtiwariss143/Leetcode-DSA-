@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/1470-shuffle-the-array) |
 | [1748-sum-of-unique-elements](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/1748-sum-of-unique-elements) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/0434-number-of-segments-in-a-string) |
 | [0796-rotate-string](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/0796-rotate-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/1796-second-largest-digit-in-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3340-check-balanced-string](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/3340-check-balanced-string) |
 ## Sorting
 |  |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/0016-3sum-closest) |
 | [0125-valid-palindrome](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/0125-valid-palindrome) |
 | [0922-sort-array-by-parity-ii](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/0922-sort-array-by-parity-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anujtiwariss143/Leetcode-DSA-/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Trie
 |  |
